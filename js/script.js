@@ -6,12 +6,43 @@
 
 const projects = [
   {
-    title: "WasteWatch AI",
-    description: "AI-focused waste management project. Add a short explanation of the problem it solves and your contribution.",
-    technologies: ["AI / ML", "Web Development", "JavaScript"],
-    image: "images/projects/wastewatch-ai.jpg",
+    title: "Groq AI Bot",
+    description: "An AI chatbot that answers user questions in real time using the Groq API. Built to give quick responses through a simple chat interface.",
+    technologies: ["AI / LLM", "Groq API", "JavaScript", "Web Development"],
+    image: "images/projects/grq-ai-bot.jpg",
+    live: "https://groq-ai-chattbot.onrender.com",      
+    github: "https://github.com/campus18/grq-ai-bot"
+  },
+  {
+    title: "Zerodha Trading Platform Clone",
+    description: "A learning project inspired by Zerodha, with a trading dashboard to view holdings, positions and watchlist, and to place demo orders.",
+    technologies: ["React", "Node.js", "Express", "MongoDB"],
+    image: "images/projects/zerodha-clone.jpg",
+    live: "https://zerodha-clone-seven-psi.vercel.app/",    
+      github: "https://github.com/campus18/zerodha-clone"
+  },
+  {
+    title: "CBT Examination System",
+    description: "An online MCQ test platform with timed exams, a question palette, Mark for Review, automatic scoring and an admin panel to manage questions and tests.",
+    technologies: ["React", "Vite", "Python", "Django REST Framework", "SQLite"],
+    image: "images/projects/cbt-exam-system.jpg",
+    live: "https://pyverse-solutions.vercel.app/",       // Paste live demo URL
+    github: "https://github.com/Pradeepyaduvanshi08/pyverse-solutions"      
+  },
+  {
+    title: "Spam Detector",
+    description: "A machine learning project that classifies messages as spam or not spam using text preprocessing and a trained classification model.",
+    technologies: ["Python", "AI / ML", "Scikit-learn", "Pandas", "NLP"],
+    image: "images/projects/spam-detector.jpg",
+    github: "https://github.com/Pradeepyaduvanshi08/pyverse-solutions"      
+  },
+  {
+    title: "Annual Product Sales Dashboard",
+    description: "An interactive dashboard that analyses a year of product sales, showing monthly trends, top-selling products and total revenue through charts.",
+    technologies: ["Power BI", "Excel", "Data Analysis", "Data Visualization"],
+    image: "images/projects/sales-dashboard.jpg",
     live: "",       // Paste live demo URL
-    github: "https://github.com/campus18/wastewatch-ai"
+    github: ""      // Paste GitHub repo URL
   },
  
   
